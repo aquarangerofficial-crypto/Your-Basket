@@ -1,0 +1,10 @@
+{
+  "name": "Your Basket", "short_name": "Your Basket", "description": "Toss in photos, files, links and notes. They find their own place.",
+  "start_url": "/", "id": "/", "display": "standalone", "background_color": "#fbf4e6", "theme_color": "#fbf4e6",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": { "action": "/share", "method": "POST", "enctype": "multipart/form-data", "params": { "title": "title", "text": "text", "url": "url", "files": [{ "name": "files", "accept": ["image/*", "video/*", "application/pdf", "text/*", ".docx"] }] } }
+}

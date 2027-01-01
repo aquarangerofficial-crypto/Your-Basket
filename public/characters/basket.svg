@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 104" role="img" aria-label="Basket">
+  <ellipse cx="60" cy="98" rx="38" ry="4" fill="#6b5b45" opacity=".13"/>
+  <path d="M17 26 H103 L97.5 80 Q96 94 82 94 H38 Q24 94 22.5 80 Z" fill="#fffefb"/>
+  <path d="M103 26 L97.5 80 Q96 94 82 94 H38 Q28.5 94 24.8 87.5 Q29 89 36 89 H76 Q89 89 90.3 77 L95.5 26 Z" fill="#f1ebe1"/>
+  <path d="M29.5 41 V49 M41.7 41 V49 M53.9 41 V49 M66.1 41 V49 M78.3 41 V49 M90.5 41 V49" fill="none" stroke="#ddd4c6" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M17 26 H103 L97.5 80 Q96 94 82 94 H38 Q24 94 22.5 80 Z" fill="none" stroke="#c9bfb1" stroke-width="2.25" stroke-linejoin="round"/>
+  <rect x="8" y="6" width="104" height="26" rx="13" fill="#fffefb" stroke="#c9bfb1" stroke-width="2.25"/>
+  <rect x="17" y="12" width="86" height="13" rx="6.5" fill="#ddd4c6"/>
+  <circle cx="40.5" cy="62.2" r="5" fill="#1c1917"/>
+  <circle cx="79.5" cy="62.2" r="5" fill="#1c1917"/>
+  <path d="M53.5 73.5 Q60 81 66.5 73.5" fill="none" stroke="#1c1917" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
