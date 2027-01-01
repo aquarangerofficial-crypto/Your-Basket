@@ -16,7 +16,8 @@ function required(name: string, inDevelopment: string): string {
 export const config = {
   production,
   port: number("PORT", 3000),
-  url: required("APP_URL", "http://localhost:5173").replace(/\/$/, ""),
+  // Render says what address it gave us, so there is nothing to fill in until you have a domain
+  url: (env.APP_URL || env.RENDER_EXTERNAL_URL || required("APP_URL", "http://localhost:5173")).replace(/\/$/, ""),
   databaseUrl: required("DATABASE_URL", "postgres://postgres@localhost:5432/yourbasket"),
   authSecret: required("AUTH_SECRET", "only-for-development-only-for-development"),
   /** Who runs the site, for the legal pages and emails. */

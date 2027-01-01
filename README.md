@@ -5,13 +5,12 @@ Sorting happens on the server, so people can close the page.
 
 ## Put it online
 
-1. Push this folder to a GitHub repository.
-2. On [Render](https://render.com), choose **New > Blueprint** and pick the repository. `render.yaml` sets up the
-   server, database and disk. Any host that runs a Dockerfile with Postgres works too: see `.env.example`.
-3. Fill in the values it asks for. `npm run keys` makes the notification keys and a secret.
-4. In the Claude Console, set a monthly spend limit.
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/aquarangerofficial-crypto/your-basket)
 
-Before opening to the public: set up email, have `src/components/site/legal.tsx` checked (it is a draft), turn on
+The button sets up the server, database and disk, and asks only for a Claude API key. Set a monthly spend limit for
+that key in the Claude Console. Any host that runs a Dockerfile with Postgres works too: see `.env.example`.
+
+Before opening to the public: set up email and your name (see `.env.example`), have `src/components/site/legal.tsx` checked (it is a draft), turn on
 database backups, and try a real sign-up, upload, password reset and account deletion.
 
 ## Work on it
